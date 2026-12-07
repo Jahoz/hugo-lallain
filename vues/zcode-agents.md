@@ -1,6 +1,6 @@
 # zcode-agents — Hugo Lallain
 
-> **Passeport** — vue « zcode-agents » · format: `prosopon/0.6` · auteur: `Hugo Lallain` · canon: `prosopon@62f7390a4509` · générée: `2026-11-02` · signature: `zcode-agents.md.sig` · clé: `outils/cle-signature.pub` · adresse: `https://github.com/Jahoz/hugo-lallain`.
+> **Passeport** — vue « zcode-agents » · format: `prosopon/0.7` · auteur: `Hugo Lallain` · canon: `prosopon@28ed7a7e0b3e` · générée: `2026-12-07` · signature: `zcode-agents.md.sig` · clé: `outils/cle-signature.pub` · adresse: `https://github.com/Jahoz/hugo-lallain`.
 > **Vérifier** : `ssh-keygen -Y verify -f outils/signataires-autorises -I hugo.akawam@gmail.com -n file -s zcode-agents.md.sig < zcode-agents.md` — la version courante vit à l'adresse du passeport ; ou, le canon en main, relancer `node outils/construire-vues.mjs` et comparer l'empreinte du canon.
 > Générée, jamais éditée à la main : corriger le canon dans `~/Developer/personne`.
 
@@ -118,4 +118,7 @@ Devenue ~/.zcode/AGENTS.md en v0.2 — le canon est la source : corriger le cano
   réinstaller ou le mettre à jour via l'interface.
 - Le hook mimosa scanne les écritures : d'où les règles 1 et 2 du
   canon — les contournements shell sont bloqués, à juste titre.
-- Langue du code et des commentaires des projets : français.
+- Langue du code, du nommage (variables, base de données) et des
+  commentaires des projets : anglais — lisible et professionnel ; le
+  français n'a pas sa place dans le code. Les réponses, elles, restent en
+  français.

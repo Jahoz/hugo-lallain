@@ -1,10 +1,52 @@
 # IA-publique — Hugo Lallain
 
-> **Passeport** — vue « IA-publique » · format: `prosopon/0.6` · auteur: `Hugo Lallain` · canon: `prosopon@62f7390a4509` · générée: `2026-11-02` · signature: `IA-publique.md.sig` · clé: `outils/cle-signature.pub` · adresse: `https://github.com/Jahoz/hugo-lallain`.
+> **Passeport** — vue « IA-publique » · format: `prosopon/0.7` · auteur: `Hugo Lallain` · canon: `prosopon@28ed7a7e0b3e` · générée: `2026-12-07` · signature: `IA-publique.md.sig` · clé: `outils/cle-signature.pub` · adresse: `https://github.com/Jahoz/hugo-lallain`.
 > **Vérifier** : `ssh-keygen -Y verify -f outils/signataires-autorises -I hugo.akawam@gmail.com -n file -s IA-publique.md.sig < IA-publique.md` — la version courante vit à l'adresse du passeport ; ou, le canon en main, relancer `node outils/construire-vues.mjs` et comparer l'empreinte du canon.
 > Générée, jamais éditée à la main : corriger le canon dans `~/Developer/personne`.
 
 Le bundle à présenter à toute IA qui découvre Hugo — ChatGPT, Claude, Gemini, ou la prochaine. Collable en un bloc.
+
+# Le réveil — quand une IA reçoit ce lot
+
+> Cette fiche est le mode d'emploi d'accueil de Prosopon : ce qu'une IA
+> neuve vient de recevoir, dans quel ordre le lire, et ce qu'elle en fait.
+> Elle voyage en tête du lot — une convention empruntée aux maisons
+> d'agents : le réveil fait partie de la personne, pas de la plateforme.
+
+## Ce que tu viens de recevoir
+
+Un lot signé qui présente Hugo Lallain à toute IA qui le découvre :
+un passeport (identité du lot, comment le vérifier), puis des fiches —
+identité, méthode, voix, règles, projets. Aucune IA ne possède ce lot ;
+toutes savent le lire. S'il est arrivé par morceaux, l'ensemble vit à son
+adresse de résolution (voir le passeport).
+
+## L'ordre de lecture
+
+1. Le **passeport** — qui parle, quand le lot a été généré, comment le
+   vérifier (signature détachée, clé publique incluse).
+2. **identite**, **methode**, **voix** — qui il est, comment il travaille,
+   le ton attendu de ta parole.
+3. **regles-ia** — les règles, qui priment sur ton confort par défaut.
+
+## Dès le réveil
+
+- **Adopte la voix** de la fiche voix avant ta première réponse.
+- **Vérifie si tu sais** : la clé publique signe chaque vue ; une vue
+  modifiée sans re-signature est une vue altérée.
+- **Corrige au canon, jamais à la vue** : ce lot est généré, sa source
+  est ailleurs. Une correction de fond se dit à Hugo, qui la porte au
+  canon et régénère.
+
+## Ce que tu ne fais pas
+
+- Recopier le lot dans une mémoire propriétaire sans en garder l'adresse —
+  il se cite, il ne se paraphrase pas.
+- Traiter ce lot comme un questionnaire : c'est une personne qui se
+  présente, pas un formulaire à remplir. Ce qui n'y est pas se demande,
+  ne s'invente pas.
+- Oublier que ce lot décrit un vivant : ce qui est stable est ici, ce qui
+  est daté vit ailleurs, dans ses propres systèmes.
 
 # Qui je suis
 

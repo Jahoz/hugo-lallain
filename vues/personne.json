@@ -1,9 +1,9 @@
 {
   "passeport": {
-    "format": "prosopon/0.6",
+    "format": "prosopon/0.7",
     "auteur": "Hugo Lallain",
-    "canon": "prosopon@62f7390a4509",
-    "generee": "2026-11-02",
+    "canon": "prosopon@28ed7a7e0b3e",
+    "generee": "2026-12-07",
     "signature": "personne.json.sig",
     "cle": "outils/cle-signature.pub",
     "adresse": "https://github.com/Jahoz/hugo-lallain"

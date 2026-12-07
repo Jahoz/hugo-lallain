@@ -11,3 +11,4 @@
 | 15/10/2026 | `prosopon@8394b9dbc40d` | Phylax entre à l'index public des projets ; la ligne Telos suit (vitrine en pré-lancement, l'ERP tourne) — canon prosopon@8394b9dbc40d |
 | 02/11/2026 | `prosopon@1665ce3e533b` | Péira entre à l'index public des projets — le banc d'épreuve des situations, dont Phylax fut le premier-né |
 | 02/11/2026 | `prosopon@62f7390a4509` | publication |
+| 07/12/2026 | `prosopon@28ed7a7e0b3e` | le code s'écrit en anglais (nommage, commentaires) ; la fiche réveil entre au canon (prosopon 0.7) |

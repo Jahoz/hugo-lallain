@@ -1,6 +1,6 @@
 {
   "format": "prosopon",
-  "version": "0.6",
+  "version": "0.7",
   "auteur": "Hugo Lallain",
   "depot": "local — aucune publication sans décision de l'auteur",
   "resolution": "https://github.com/Jahoz/hugo-lallain",
@@ -11,6 +11,7 @@
     { "id": "voix", "fichier": "canon/voix.md", "visibilite": "public" },
     { "id": "regles-ia", "fichier": "canon/regles-ia.md", "visibilite": "public" },
     { "id": "projets", "fichier": "canon/projets.md", "visibilite": "public" },
+    { "id": "reveil", "fichier": "canon/reveil.md", "visibilite": "public" },
     { "id": "prive", "fichier": "canon/prive.md", "visibilite": "prive" },
     { "id": "annexe-zcode", "fichier": "canon/annexes/zcode.md", "visibilite": "annexe" }
   ],
@@ -19,7 +20,7 @@
       "nom": "IA-publique",
       "fichier": "vues/IA-publique.md",
       "description": "Le bundle à présenter à toute IA qui découvre Hugo — ChatGPT, Claude, Gemini, ou la prochaine. Collable en un bloc.",
-      "sections": ["identite", "methode", "voix", "regles-ia", "projets"]
+      "sections": ["reveil", "identite", "methode", "voix", "regles-ia", "projets"]
     },
     {
       "nom": "zcode-agents",
